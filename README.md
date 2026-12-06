@@ -14,8 +14,11 @@ Soft-decision decoding of BCH(127,64), CCSDS(128,64) and a 5G NR UCI repetition 
 | CCSDS (128,64) upper | 931 / 172.9 | **677** / 204.0 | 2043 / 207.2 | 2532 / 208.9 | 1744 / 205.0 |
 | BCH full (440 us) | 913 / 203.8 | 641 / 246.0 | 813 / 3247 | **573** / 3615 | 583 / 692 |
 | CCSDS full (440 us) | 931 / 186.7 | 624 / 232.3 | 838 / 3257 | **587** / 3615 | 606 / 665 |
+| QR (104,52) upper (8192 frames; gates tuned on 2048 dev frames) | 810 / 122.0 | **681** / 135.7 | 1786 / 132.4 | 2511 / 130.7 | 1781 / 139.8 |
+| QR (104,52) full (440 us) | 810 / 131.7 | 677 / 149.5 | 639 / 2617 | **545** / 3618 | 582 / 398 |
 
   At matched CPU the GCD family makes 2.5-4x gate 24's errors. Only with 3-15x the CPU do ranked GCD / ranked stop reach about 8% fewer errors than gate 24 (BCH 573 vs 641, CCSDS 587 vs 624; no paired test run). The 'matched' panel is in the receipts too (BCH gate 24 899 vs GCD 2140). These GCD arms are our own implementation (not Zheng-Ma's code), so an outside GCD reproduction is still open.
+- Third family: extended QR (104,52), `frontier/gcd-arms/qr-104-52/RESULT.md`. At matched CPU gate 24 makes 754 errors vs GCD 1898, but zero/extended-zero OSD arms make 706-708, fewer than gate 24; gate 24 is not the best arm there, and its upper-panel CPU is 11% above projected.
 - Host was heavily loaded (load ~50), so absolute CPU is noisy; arms alternate per frame.
 
 ## Where
