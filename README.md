@@ -6,7 +6,16 @@ Soft-decision decoding of BCH(127,64), CCSDS(128,64) and a 5G NR UCI repetition 
 - At matched CPU gate 24 **loses** on BCH and CCSDS (2 wins/128 losses, 0/112) because its calibrated cutoff (58 us BCH vs 99 us at the upper budget) stops the triple search early.
 - With +8-12% CPU it recovers 210 (BCH) and 238 (CCSDS) frames against 16 and 13 losses vs projected OSD (sign test p < 1e-43), cutting frame errors about 20-25%. On repetition it wins at equal CPU.
 - Same-harness ORBGRAND (`orbgrand` arm, `run.log`), 4096 frames: BCH 5315 errors at 448.5 ms vs gate 24's 752 at 435.9 ms; CCSDS 5275 at 450.8 ms vs 743 at 423.6 ms. The arm used the 500 us ceiling cutoff calibrated in this harness, and the zero-intercept/partial/segmented variants fared no better.
-- Not shown: a same-harness GCD or OSD-3 arm on BCH/CCSDS at the upper budget (the GCD arm only ran on repetition: 2117 errors vs gate 24's 899). In a separate harness (`frontier/gcd-fixed`) reliability-adaptive GCD at +14% CPU made about 2.2x projected's errors; this orders decoders but is not a paired test.
+- Same-harness GCD arms (fresh seed 20261205, 4096 frames/code, run on idle vlad-kit; `frontier/gcd-arms/`). Frame errors / summed CPU ms at the upper budget (the full-panel column gives each arm a 440 us deadline, so its CPU is not matched):
+
+| Code | projected OSD | gate 24 | GCD | ranked GCD | ranked stop |
+|---|---:|---:|---:|---:|---:|
+| BCH (127,64) upper | 912 / 190.4 | **648** / 228.4 | 2053 / 224.6 | 2570 / 226.4 | 1670 / 224.5 |
+| CCSDS (128,64) upper | 931 / 172.9 | **677** / 204.0 | 2043 / 207.2 | 2532 / 208.9 | 1744 / 205.0 |
+| BCH full (440 us) | 913 / 203.8 | 641 / 246.0 | 813 / 3247 | **573** / 3615 | 583 / 692 |
+| CCSDS full (440 us) | 931 / 186.7 | 624 / 232.3 | 838 / 3257 | **587** / 3615 | 606 / 665 |
+
+  At matched CPU the GCD family makes 2.5-4x gate 24's errors. Only with 3-15x the CPU do ranked GCD / ranked stop reach about 8% fewer errors than gate 24 (BCH 573 vs 641, CCSDS 587 vs 624; no paired test run). The 'matched' panel is in the receipts too (BCH gate 24 899 vs GCD 2140). These GCD arms are our own implementation (not Zheng-Ma's code), so an outside GCD reproduction is still open.
 - Host was heavily loaded (load ~50), so absolute CPU is noisy; arms alternate per frame.
 
 ## Where
