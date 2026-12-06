@@ -1,0 +1,45 @@
+{
+  "fixture": {
+    "A": 32,
+    "K": 43,
+    "N": 64,
+    "E": 64,
+    "n_max": 10,
+    "n_pc": 0,
+    "i_il": 0,
+    "i_bil": 1,
+    "i_seg": 0,
+    "crc_polynomial": "e21",
+    "specification": "ETSI TS 138 212 V16.11.0"
+  },
+  "channel": "BPSK IID AWGN in transmitted order, payload Eb/N0 and quantization scale 256",
+  "ebn0_db": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "seeds": [
+    35353960738273840871554322134,
+    5850968659643561599022883418,
+    68352394316966318828016845193,
+    40411388612017322251462711040
+  ],
+  "frames_per_seed": 512,
+  "arms": [
+    "fast4",
+    "fast8",
+    "fallback4",
+    "fallback8",
+    "dynamic4",
+    "dynamic8",
+    "projected",
+    "rescue"
+  ],
+  "outer_ceiling_ns": 500000,
+  "list_deadline_ns": 440000,
+  "projected_deadline_ns": 255000,
+  "rescue_phase_ns": 60000,
+  "rescue_gate_nats": 24,
+  "osd_pair_gate_nats": 14,
+  "osd_triple_gate_nats": 32
+}

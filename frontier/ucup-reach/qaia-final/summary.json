@@ -1,0 +1,218 @@
+{
+  "public rate 1/2": {
+    "fixtures": 12,
+    "frames": 1200,
+    "baseline": {
+      "bits": 27722,
+      "fe": 910,
+      "cpu_s": 26.64888699999999,
+      "wall_s": 29.75063437828794,
+      "sum_db": 224.56549850251966,
+      "max_case_wall_s": 6.594344337005168
+    },
+    "candidate": {
+      "bits": 28483,
+      "fe": 898,
+      "cpu_s": 26.848858999999983,
+      "wall_s": 28.623731332132593,
+      "sum_db": 224.2433339963294,
+      "max_case_wall_s": 5.084789342014119
+    },
+    "candidate_only": 14,
+    "baseline_only": 2,
+    "changed": 412,
+    "paired_fe_p": 0.004180908203125
+  },
+  "public rate 2/3": {
+    "fixtures": 12,
+    "frames": 1200,
+    "baseline": {
+      "bits": 13156,
+      "fe": 945,
+      "cpu_s": 27.927540999999977,
+      "wall_s": 31.05720010609366,
+      "sum_db": 266.85387581814473,
+      "max_case_wall_s": 6.400724513921887
+    },
+    "candidate": {
+      "bits": 13693,
+      "fe": 893,
+      "cpu_s": 28.93025800000003,
+      "wall_s": 32.08028337592259,
+      "sum_db": 268.2233891623654,
+      "max_case_wall_s": 6.760030088014901
+    },
+    "candidate_only": 54,
+    "baseline_only": 2,
+    "changed": 558,
+    "paired_fe_p": 4.4325654258159375e-14
+  },
+  "public rate 3/4": {
+    "fixtures": 12,
+    "frames": 1200,
+    "baseline": {
+      "bits": 15332,
+      "fe": 1123,
+      "cpu_s": 14.277084999999985,
+      "wall_s": 16.057491531362757,
+      "sum_db": 252.42882025596901,
+      "max_case_wall_s": 3.221337807131931
+    },
+    "candidate": {
+      "bits": 15431,
+      "fe": 1108,
+      "cpu_s": 14.924412999999987,
+      "wall_s": 16.539178369566798,
+      "sum_db": 252.4734065968902,
+      "max_case_wall_s": 3.350841588107869
+    },
+    "candidate_only": 18,
+    "baseline_only": 3,
+    "changed": 605,
+    "paired_fe_p": 0.0014896392822265625
+  },
+  "holdout-r12": {
+    "fixtures": 9,
+    "frames": 1080,
+    "baseline": {
+      "bits": 18936,
+      "fe": 449,
+      "cpu_s": 14.918846000000043,
+      "wall_s": 16.8037940999493,
+      "sum_db": 224.830952179988,
+      "max_case_wall_s": 2.8265450710896403
+    },
+    "candidate": {
+      "bits": 19665,
+      "fe": 428,
+      "cpu_s": 15.016079000000024,
+      "wall_s": 17.075241124257445,
+      "sum_db": 228.24558772378134,
+      "max_case_wall_s": 2.87495531514287
+    },
+    "candidate_only": 22,
+    "baseline_only": 1,
+    "changed": 278,
+    "paired_fe_p": 5.7220458984375e-06
+  },
+  "holdout-large": {
+    "fixtures": 4,
+    "frames": 240,
+    "baseline": {
+      "bits": 2674,
+      "fe": 164,
+      "cpu_s": 11.425140999999972,
+      "wall_s": 11.701158771989867,
+      "sum_db": 100.17849503924558,
+      "max_case_wall_s": 3.1257088179700077
+    },
+    "candidate": {
+      "bits": 2860,
+      "fe": 156,
+      "cpu_s": 11.948460000000031,
+      "wall_s": 12.154505879851058,
+      "sum_db": 100.33020971401437,
+      "max_case_wall_s": 3.226501733995974
+    },
+    "candidate_only": 8,
+    "baseline_only": 0,
+    "changed": 68,
+    "paired_fe_p": 0.0078125
+  },
+  "holdout-r23": {
+    "fixtures": 3,
+    "frames": 300,
+    "baseline": {
+      "bits": 552,
+      "fe": 189,
+      "cpu_s": 10.327882000000045,
+      "wall_s": 10.53497120901011,
+      "sum_db": 90.37894146401592,
+      "max_case_wall_s": 4.632622345816344
+    },
+    "candidate": {
+      "bits": 484,
+      "fe": 170,
+      "cpu_s": 10.522512999999957,
+      "wall_s": 10.999473178992048,
+      "sum_db": 92.46313356527631,
+      "max_case_wall_s": 4.846416854998097
+    },
+    "candidate_only": 20,
+    "baseline_only": 1,
+    "changed": 72,
+    "paired_fe_p": 2.09808349609375e-05
+  },
+  "holdout-r34-large": {
+    "fixtures": 6,
+    "frames": 600,
+    "baseline": {
+      "bits": 14236,
+      "fe": 599,
+      "cpu_s": 15.406953999999981,
+      "wall_s": 15.744616563199088,
+      "sum_db": 129.59078971857866,
+      "max_case_wall_s": 2.7740679520647973
+    },
+    "candidate": {
+      "bits": 14604,
+      "fe": 598,
+      "cpu_s": 15.510607999999987,
+      "wall_s": 15.950180205749348,
+      "sum_db": 129.06179803189184,
+      "max_case_wall_s": 2.826011298922822
+    },
+    "candidate_only": 1,
+    "baseline_only": 0,
+    "changed": 401,
+    "paired_fe_p": 1.0
+  },
+  "stress": {
+    "fixtures": 2,
+    "frames": 1000,
+    "baseline": {
+      "bits": 21768,
+      "fe": 710,
+      "cpu_s": 37.71584000000004,
+      "wall_s": 38.78516733110882,
+      "sum_db": 42.645660426199406,
+      "max_case_wall_s": 26.173031798098236
+    },
+    "candidate": {
+      "bits": 22197,
+      "fe": 695,
+      "cpu_s": 37.456721000000016,
+      "wall_s": 39.24371526599862,
+      "sum_db": 42.510324606171295,
+      "max_case_wall_s": 26.633042795117944
+    },
+    "candidate_only": 15,
+    "baseline_only": 0,
+    "changed": 450,
+    "paired_fe_p": 6.103515625e-05
+  },
+  "all": {
+    "fixtures": 60,
+    "frames": 6820,
+    "baseline": {
+      "bits": 114376,
+      "fe": 5089,
+      "cpu_s": 158.64817600000006,
+      "wall_s": 170.43503399100155,
+      "sum_db": 1331.4730334046606,
+      "max_case_wall_s": 26.173031798098236
+    },
+    "candidate": {
+      "bits": 117417,
+      "fe": 4946,
+      "cpu_s": 161.157911,
+      "wall_s": 172.6663087324705,
+      "sum_db": 1337.5511833967203,
+      "max_case_wall_s": 26.633042795117944
+    },
+    "candidate_only": 152,
+    "baseline_only": 9,
+    "changed": 2844,
+    "paired_fe_p": 1.1591500654062517e-34
+  }
+}

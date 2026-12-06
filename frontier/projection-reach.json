@@ -1,0 +1,26 @@
+{
+  "BCH-127": {
+    "eligible": 73,
+    "free_cost_at_1024": 20,
+    "free_cost_at_256": 6,
+    "free_cost_at_4096": 38,
+    "projected_cost_at_1024": 72,
+    "projected_cost_at_256": 70,
+    "projected_cost_at_4096": 73,
+    "rank_sum_at_1024": 19,
+    "rank_sum_at_256": 6,
+    "rank_sum_at_4096": 38
+  },
+  "QC-LDPC-128": {
+    "eligible": 68,
+    "free_cost_at_1024": 24,
+    "free_cost_at_256": 8,
+    "free_cost_at_4096": 46,
+    "projected_cost_at_1024": 68,
+    "projected_cost_at_256": 62,
+    "projected_cost_at_4096": 68,
+    "rank_sum_at_1024": 23,
+    "rank_sum_at_256": 8,
+    "rank_sum_at_4096": 46
+  }
+}

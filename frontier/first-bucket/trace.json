@@ -1,0 +1,10 @@
+{
+  "bch-127-64": {
+    "extension_gate": 24,
+    "witness_scored": 3
+  },
+  "ccsds-128-64": {
+    "extension_gate": 26,
+    "witness_scored": 3
+  }
+}

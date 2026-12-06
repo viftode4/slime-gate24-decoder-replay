@@ -1,0 +1,14 @@
+{
+  "benchmark.py": "e41e9a45254d4f3eec20251661c1e3cb47a9ead719335cdc06d3569d102cf977",
+  "replay.py": "4a62c6e4220a5c0e012549f7b287a0b82cc437b27d098993c0ddb70f723ef031",
+  "bch-127-64.json": "d0a4d7ac1e1dc570129ea42db08ea60f5f3519556e8158afa69b371f6202adf4",
+  "ccsds-128-64.json": "7fab422a3a38c589acccdc23a8b887e31c9fdea5c6760cab1ee41396d885fee1",
+  "bp-osd/decode.cpp": "40e35d74883268dfb5c9ce71f384abbe33e6950f2f75179a4fe1c19d8dd18412",
+  "bp-osd/stronger/compare.cpp": "b39b6f48f8afc771c34457f4a161c156cd5959c09109b98b5f083a6267ee4a4b",
+  "bp-osd/stronger/evaluate.py": "65a9362b933b54146706c1aa1b36fb96a7d6583fd9b2611dc5e9788c1a5e13ac",
+  "bp-osd/stronger/frontier.cpp": "19f528fcdbb0c87ac04893ba39884e27e444b2efc8576b420f762edcdbe313e0",
+  "bp-osd/stronger/projected.hpp": "afc16e4b9347c28db2b062da21b3df6fc5ef1d78b1127f0b7187f2b9ff91d93c",
+  "bp-osd/stronger/sygrand.hpp": "89325db860fe0334fd567f564fb895d88c979e4791cedf44d00b1110cb87d877",
+  "receipt-v2/bch-127-64/calibration.json": "cd4fdf4c8905d67d4416562a7ef21434adbf2249c941460466700362743016cb",
+  "receipt-v2/ccsds-128-64/calibration.json": "e5e72ebdd6afc01f2614d5100d87eaccdb02d01c809b5cd861a7944d87333f91"
+}

@@ -1,0 +1,9 @@
+{
+  "specification": "ETSI TS 138 212 V16.11.0",
+  "channel": "BPSK IID AWGN in transmitted order, payload Eb/N0, sum repeated observations then quantize at scale 256",
+  "ebn0_db": [1.0, 2.0, 3.0],
+  "seed_count": 8,
+  "frames_per_seed": 512,
+  "outer_ceiling_ns": 500000,
+  "scope": "Development comparison with the frozen local decoder arms. A separately built upstream comparator and evaluator seeds are required for an independent confirmation."
+}

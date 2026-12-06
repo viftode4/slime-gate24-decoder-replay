@@ -1,0 +1,733 @@
+{
+  "observation_sha256": [
+    "6a94eb1739c091ee0e8f3bd815239f6641a06e7df7c48150e73189513b2c5ffe",
+    "d88ba053f96260e25d47dff55f3558705a9075db783dd709b004184bb756d5da",
+    "dfa725a4a8bd96a60892399879c253240b51de4034e2e9459a4a63dc7ea9e982",
+    "4317bf3058dbddce0ca763f8f3b5de96b4e014618ec64da78a7bdcfdab25fc54",
+    "16510641c1cfa0778f3a3a1a797bcf468cb4136bbbebfb63e71c5963d55d3319",
+    "7b55f338ad180f9775cf51d2facb814b4b681d5f69fb42053d097b945e1a4f64"
+  ],
+  "target_cpu_ns": 38643475,
+  "profiles": {
+    "12000": {
+      "aff4": {
+        "cpu_ns": 20560230,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 37956805,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 68557007,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 144172057,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 58948367,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 42729333,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 43473033,
+        "frame_errors": 139
+      },
+      "hybrid": {
+        "cpu_ns": 36263208,
+        "frame_errors": 134
+      },
+      "gcd": {
+        "cpu_ns": 23795509,
+        "frame_errors": 755
+      },
+      "soft_dai": {
+        "cpu_ns": 22298782,
+        "frame_errors": 671
+      },
+      "orbgrand": {
+        "cpu_ns": 31238825,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 23844325,
+        "frame_errors": 399
+      }
+    },
+    "18000": {
+      "aff4": {
+        "cpu_ns": 19713570,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 37415915,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 66677202,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 138420378,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 56815503,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 40976737,
+        "frame_errors": 145
+      },
+      "rescue": {
+        "cpu_ns": 41724753,
+        "frame_errors": 137
+      },
+      "hybrid": {
+        "cpu_ns": 34751892,
+        "frame_errors": 133
+      },
+      "gcd": {
+        "cpu_ns": 30485572,
+        "frame_errors": 435
+      },
+      "soft_dai": {
+        "cpu_ns": 25215897,
+        "frame_errors": 426
+      },
+      "orbgrand": {
+        "cpu_ns": 40252178,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 23312194,
+        "frame_errors": 392
+      }
+    },
+    "23000": {
+      "aff4": {
+        "cpu_ns": 22571628,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 41158873,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 73950341,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 153710402,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 65732707,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 45756328,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 48769851,
+        "frame_errors": 140
+      },
+      "hybrid": {
+        "cpu_ns": 40937193,
+        "frame_errors": 133
+      },
+      "gcd": {
+        "cpu_ns": 37938197,
+        "frame_errors": 386
+      },
+      "soft_dai": {
+        "cpu_ns": 29692832,
+        "frame_errors": 387
+      },
+      "orbgrand": {
+        "cpu_ns": 49269768,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 27185375,
+        "frame_errors": 363
+      }
+    },
+    "28000": {
+      "aff4": {
+        "cpu_ns": 21426036,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 39416722,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 70392654,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 147339238,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 63697422,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 43661410,
+        "frame_errors": 143
+      },
+      "rescue": {
+        "cpu_ns": 45346320,
+        "frame_errors": 138
+      },
+      "hybrid": {
+        "cpu_ns": 38643475,
+        "frame_errors": 133
+      },
+      "gcd": {
+        "cpu_ns": 44403189,
+        "frame_errors": 337
+      },
+      "soft_dai": {
+        "cpu_ns": 30997624,
+        "frame_errors": 340
+      },
+      "orbgrand": {
+        "cpu_ns": 57167322,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 27315415,
+        "frame_errors": 322
+      }
+    },
+    "33000": {
+      "aff4": {
+        "cpu_ns": 20143580,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 37139965,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 65843098,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 136673087,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 58380729,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 40716919,
+        "frame_errors": 143
+      },
+      "rescue": {
+        "cpu_ns": 41916300,
+        "frame_errors": 138
+      },
+      "hybrid": {
+        "cpu_ns": 35368451,
+        "frame_errors": 136
+      },
+      "gcd": {
+        "cpu_ns": 50986940,
+        "frame_errors": 289
+      },
+      "soft_dai": {
+        "cpu_ns": 32484482,
+        "frame_errors": 290
+      },
+      "orbgrand": {
+        "cpu_ns": 63562783,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 27676422,
+        "frame_errors": 270
+      }
+    },
+    "38000": {
+      "aff4": {
+        "cpu_ns": 19712440,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 37227024,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 66236957,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 137720991,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 57870648,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 40975811,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 41720141,
+        "frame_errors": 137
+      },
+      "hybrid": {
+        "cpu_ns": 34870723,
+        "frame_errors": 134
+      },
+      "gcd": {
+        "cpu_ns": 58217819,
+        "frame_errors": 264
+      },
+      "soft_dai": {
+        "cpu_ns": 34750601,
+        "frame_errors": 269
+      },
+      "orbgrand": {
+        "cpu_ns": 71409721,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 29291538,
+        "frame_errors": 239
+      }
+    },
+    "45000": {
+      "aff4": {
+        "cpu_ns": 19383593,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 36177420,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 65558800,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 135730724,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 56368312,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 40095245,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 41054182,
+        "frame_errors": 138
+      },
+      "hybrid": {
+        "cpu_ns": 34289742,
+        "frame_errors": 134
+      },
+      "gcd": {
+        "cpu_ns": 67020050,
+        "frame_errors": 241
+      },
+      "soft_dai": {
+        "cpu_ns": 37545581,
+        "frame_errors": 241
+      },
+      "orbgrand": {
+        "cpu_ns": 82166758,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 31191535,
+        "frame_errors": 214
+      }
+    },
+    "54000": {
+      "aff4": {
+        "cpu_ns": 20126062,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 37357547,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 66559083,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 137815399,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 57966115,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 41153874,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 41979330,
+        "frame_errors": 137
+      },
+      "hybrid": {
+        "cpu_ns": 35299365,
+        "frame_errors": 133
+      },
+      "gcd": {
+        "cpu_ns": 78909564,
+        "frame_errors": 225
+      },
+      "soft_dai": {
+        "cpu_ns": 41523150,
+        "frame_errors": 226
+      },
+      "orbgrand": {
+        "cpu_ns": 96046414,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 34870968,
+        "frame_errors": 204
+      }
+    },
+    "65000": {
+      "aff4": {
+        "cpu_ns": 22053458,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 39794994,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 70590162,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 145879429,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 61449469,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 43520412,
+        "frame_errors": 143
+      },
+      "rescue": {
+        "cpu_ns": 45595467,
+        "frame_errors": 139
+      },
+      "hybrid": {
+        "cpu_ns": 38282341,
+        "frame_errors": 135
+      },
+      "gcd": {
+        "cpu_ns": 93752339,
+        "frame_errors": 215
+      },
+      "soft_dai": {
+        "cpu_ns": 46575359,
+        "frame_errors": 211
+      },
+      "orbgrand": {
+        "cpu_ns": 113756820,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 40022106,
+        "frame_errors": 190
+      }
+    },
+    "80000": {
+      "aff4": {
+        "cpu_ns": 22851244,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 40892417,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 74268287,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 153020533,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 66495932,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 45685700,
+        "frame_errors": 145
+      },
+      "rescue": {
+        "cpu_ns": 48522142,
+        "frame_errors": 140
+      },
+      "hybrid": {
+        "cpu_ns": 40590976,
+        "frame_errors": 135
+      },
+      "gcd": {
+        "cpu_ns": 112819981,
+        "frame_errors": 201
+      },
+      "soft_dai": {
+        "cpu_ns": 52575780,
+        "frame_errors": 199
+      },
+      "orbgrand": {
+        "cpu_ns": 137080961,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 44518191,
+        "frame_errors": 180
+      }
+    },
+    "110000": {
+      "aff4": {
+        "cpu_ns": 24485781,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 42780315,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 76613904,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 157966668,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 71172202,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 47932516,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 51320281,
+        "frame_errors": 141
+      },
+      "hybrid": {
+        "cpu_ns": 43715262,
+        "frame_errors": 134
+      },
+      "gcd": {
+        "cpu_ns": 149078646,
+        "frame_errors": 184
+      },
+      "soft_dai": {
+        "cpu_ns": 62839723,
+        "frame_errors": 188
+      },
+      "orbgrand": {
+        "cpu_ns": 183480207,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 54074684,
+        "frame_errors": 163
+      }
+    },
+    "160000": {
+      "aff4": {
+        "cpu_ns": 23603296,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 41312420,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 74273674,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 154314103,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 64396248,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 45822458,
+        "frame_errors": 145
+      },
+      "rescue": {
+        "cpu_ns": 49536112,
+        "frame_errors": 143
+      },
+      "hybrid": {
+        "cpu_ns": 40388893,
+        "frame_errors": 134
+      },
+      "gcd": {
+        "cpu_ns": 208157268,
+        "frame_errors": 166
+      },
+      "soft_dai": {
+        "cpu_ns": 75324911,
+        "frame_errors": 166
+      },
+      "orbgrand": {
+        "cpu_ns": 260296504,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 64653351,
+        "frame_errors": 150
+      }
+    },
+    "250000": {
+      "aff4": {
+        "cpu_ns": 25765092,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 43493125,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 78154938,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 160823037,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 70926140,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 48461423,
+        "frame_errors": 144
+      },
+      "rescue": {
+        "cpu_ns": 52932406,
+        "frame_errors": 142
+      },
+      "hybrid": {
+        "cpu_ns": 44100026,
+        "frame_errors": 133
+      },
+      "gcd": {
+        "cpu_ns": 318290341,
+        "frame_errors": 151
+      },
+      "soft_dai": {
+        "cpu_ns": 100428151,
+        "frame_errors": 151
+      },
+      "orbgrand": {
+        "cpu_ns": 398758072,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 86760830,
+        "frame_errors": 137
+      }
+    },
+    "440000": {
+      "aff4": {
+        "cpu_ns": 24330737,
+        "frame_errors": 399
+      },
+      "aff8": {
+        "cpu_ns": 41011856,
+        "frame_errors": 315
+      },
+      "aff16": {
+        "cpu_ns": 73439300,
+        "frame_errors": 250
+      },
+      "aff32": {
+        "cpu_ns": 150994120,
+        "frame_errors": 206
+      },
+      "aff_adaptive": {
+        "cpu_ns": 65977156,
+        "frame_errors": 206
+      },
+      "projected": {
+        "cpu_ns": 45699737,
+        "frame_errors": 143
+      },
+      "rescue": {
+        "cpu_ns": 48949476,
+        "frame_errors": 142
+      },
+      "hybrid": {
+        "cpu_ns": 40291998,
+        "frame_errors": 136
+      },
+      "gcd": {
+        "cpu_ns": 526885108,
+        "frame_errors": 132
+      },
+      "soft_dai": {
+        "cpu_ns": 136851148,
+        "frame_errors": 132
+      },
+      "orbgrand": {
+        "cpu_ns": 688769181,
+        "frame_errors": 870
+      },
+      "scl4_dai": {
+        "cpu_ns": 119313763,
+        "frame_errors": 124
+      }
+    }
+  },
+  "selection": {
+    "matched": {
+      "gcd": 23000,
+      "soft_dai": 45000,
+      "orbgrand": 18000,
+      "scl4_dai": 65000
+    },
+    "upper": {
+      "gcd": 28000,
+      "soft_dai": 65000,
+      "orbgrand": 18000,
+      "scl4_dai": 80000
+    },
+    "full": {
+      "gcd": 440000,
+      "soft_dai": 440000,
+      "orbgrand": 440000,
+      "scl4_dai": 440000
+    }
+  }
+}

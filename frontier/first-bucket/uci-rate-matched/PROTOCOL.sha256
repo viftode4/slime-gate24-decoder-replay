@@ -1,0 +1,11 @@
+66ea770efa3e792d1919b15b860162313b45bfb097cea800497691297ca7d162  fixture.py
+491d6cd0adbc3241a7e68d5796447caf07b8771c80f766de5ab1e1b02fb374d9  benchmark.py
+aa6a83bb1640d805f0a9bc5f289825f6b80bb3a5ab321e6eec11c4c4d7a19b0d  protocol.json
+89f5e167cddcd045e657165f405a60d905ab34988891dd3ffda288ed879a23f4  reliability128.json
+fd3e1f76b9eb11c465042e5b6e76337e9b0818c84316b446a2342f4637b89779  ../crc-evaluator/replay.py
+1109e1c56b055d37db265f7db57e13dd9bdb818da0be453f7aeeaba205d68dd4  ../crc-evaluator/decode.cpp
+8def2d3b69ce1f06c1deda36c732d0edc14ff76488a9a027459ec46a1b51b9b7  ../crc-evaluator/scl.hpp
+647ea67f4c32d2ebe62a209b24606c7214675af63f385a65d7a285bab1ca6e4e  ../polar/bp-osd/decode.cpp
+d5bda9940d5d5e5288899b66a71efee59dde2d60323a25bc5b8de93ca8c6865e  ../polar/bp-osd/stronger/compare.cpp
+afc16e4b9347c28db2b062da21b3df6fc5ef1d78b1127f0b7187f2b9ff91d93c  ../polar/bp-osd/stronger/projected.hpp
+e9785ab4fe01422e13c4645b579c1b32eaffaccd1d8e0d4b14f46b0fdb5dbf1b  ../polar/bp-osd/stronger/scl.hpp

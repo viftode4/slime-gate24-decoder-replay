@@ -1,0 +1,15 @@
+f37b6130276348afb21a3c4df88d3310f78557a78040a94d6a87fbbd48e873a0  build.py
+9b4ac0c9464933eee22ed4a7b911f6e713f13f2a0fc12f9526da38a6f5c7fb11  benchmark.py
+f2f5aacd53a59f050d156806b3cba43197c778e0ec49b06e0888002141ecf2a3  elimination.hpp
+0bb11d48550536c51611a425fb13c6cefafe35e33dc376eb4af48be1a527a187  segmented.hpp
+0589e924a263d565a3cb0f4f90b08d3f8ec20ffc6618050327fae9dc6d2160dd  elimination-controls.cpp
+96c2f976ee032db71b75ad672102b00eab12b75a1ab355c22cb01da207c4aed2  verify.py
+2232a2246cde2765c58aaf0ea298627a0e0c0ab8c5a04ba8e5e55c976265f3dc  ../uci-grand/PROTOCOL.sha256
+59cd98385491eead295a8267a5722e1a1d94ef27a7ab7071d31d9b86aa6b23b3  ../uci-grand/REPLAY-INPUTS.sha256
+7938fabb67d9ef0335afb8fd63acbc65c4619dffca026dd3e44b416d889ed505  ../independent/PROTOCOL.sha256
+8c5fcbf479e0a302ba7302bafb054897d15c1179260a065164f47c501c9ebe7c  ../independent/result.json
+dd47d8df0fb58de8fab40584c1588173aaeffb6155b84761833c501f660db358  ../uci-grand/repetition-matched/result.json
+179fb5ff1229401900e6e2c4250899ac7fc6555164e0e4c90cb6b6ba336a4ca7  ../uci-grand/shortened-matched/result.json
+8f14fcb41afdd4a6e7bb35a6a75d7615f0f2e99278059b6ada89bf45a475c1a2  ../../lcosd-lazy/bp-osd/stronger/lcosd.hpp
+9ff4df59cfc00af170bc41e203239c3f6f7ba128eb0aab12ca8fd7175e3af56d  ../../lcosd-lazy/bp-osd/stronger/exact_lc.cpp
+cc11b6675adfd21f9faf4c96a0d73dcb7e880861c9ed9a2f245dc2dcb0239061  shortening-reach.py

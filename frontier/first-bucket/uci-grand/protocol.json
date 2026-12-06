@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "aff4",
+    "aff8",
+    "aff16",
+    "aff32",
+    "aff_adaptive",
+    "projected",
+    "rescue",
+    "hybrid",
+    "gcd",
+    "soft_dai",
+    "orbgrand",
+    "scl4_dai"
+  ],
+  "ebn0_db": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "seed_count": 8,
+  "frames_per_seed": 512,
+  "outer_ceiling_ns": 500000,
+  "policy": "Use the same signed-zero-corrected AFF3CT list-4 decoder first on every hybrid frame with nonzero hard-decision syndrome. Use SCL2-seeded rescue on CRC erasure only. The hybrid shares the 440 us frame deadline and 60 us projected rescue phase with standalone rescue. Count all decoder setup, amortized per batch. For projected OSD use zero-magnitude weights at the shortened coordinates proven zero on the polar input basis. SCL keeps the original known-zero LLRs.",
+  "calibration_seeds": [
+    16510160398162440012228162845,
+    43109040291738550158562104467
+  ],
+  "calibration_frames_per_seed": 256,
+  "calibration_limits_ns": [
+    12000,
+    18000,
+    23000,
+    28000,
+    33000,
+    38000,
+    45000,
+    54000,
+    65000,
+    80000,
+    110000,
+    160000,
+    250000,
+    440000
+  ]
+}

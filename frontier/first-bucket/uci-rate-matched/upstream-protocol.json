@@ -1,0 +1,10 @@
+{
+  "ebn0_db": [1.0, 2.0, 3.0],
+  "seed_count": 8,
+  "frames_per_seed": 512,
+  "outer_ceiling_ns": 500000,
+  "arms": ["aff4", "aff8", "aff16", "aff32", "aff_adaptive", "projected", "rescue"],
+  "aff3ct": "v4.7.4 f6aabe7fbbc5e33bcb5ad84b5d268576e8a495f4",
+  "adaptive_list_schedule": [4, 16, 32],
+  "policy": "CRC applied to u-information and frozen inputs enforced in the AFF3CT path adapter. CRC misses use the same parity-valid OSD0 fallback. Decoder CPU includes arm setup amortized per batch. Count unpreempted AFF3CT ceiling breaches."
+}

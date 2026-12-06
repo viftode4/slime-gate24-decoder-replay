@@ -1,0 +1,96 @@
+"""One-process paired AFF3CT and projected OSD comparison."""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import math
+from pathlib import Path
+import subprocess
+
+from benchmark import frame_input
+from fixture import A, E, K, Fixture
+
+ARMS = ("aff4", "aff8", "aff16", "aff32", "aff_adaptive", "projected", "rescue")
+
+
+def profile(rows):
+    elapsed = sorted(x["cpu_ns"] for x in rows)
+    data = {field: sum(row[field] for row in rows) for field in (
+        "frame_error", "payload_errors", "codeword_errors", "base_erasure", "escalated", "invalid_frozen")}
+    return dict(data, frames=len(rows), cpu_ns=sum(elapsed),
+                p95_cpu_ns=elapsed[math.ceil(0.95 * len(elapsed)) - 1],
+                max_cpu_ns=elapsed[-1], above_500us=sum(t > 500000 for t in elapsed))
+
+
+def summarize(samples):
+    results = {arm: profile(rows) for arm, rows in samples.items()}
+    paired = {}
+    for candidate in ("projected", "rescue"):
+        for control in ARMS:
+            if control == candidate:
+                continue
+            wins = losses = 0
+            for a, b in zip(samples[candidate], samples[control], strict=True):
+                diff = b["frame_error"] - a["frame_error"]
+                wins += diff == 1
+                losses += diff == -1
+            n = wins + losses
+            p = min(1.0, 2 * sum(math.comb(n, i) for i in range(min(wins, losses) + 1)) / (1 << n))
+            paired[f"{candidate}/{control}"] = dict(candidate_only=wins, control_only=losses, p=p)
+    return dict(results=results, paired=paired)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("binary", type=Path)
+    parser.add_argument("seeds", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    args.output.mkdir()
+    fixture = Fixture()
+    protocol = json.loads(Path(__file__).with_name("upstream-protocol.json").read_text())
+    assert tuple(protocol["arms"]) == ARMS
+    seeds = json.loads(args.seeds.read_text())
+    assert len(set(seeds)) == protocol["seed_count"]
+    frames = protocol["frames_per_seed"]
+    all_samples = {arm: [] for arm in ARMS}
+    panels = {}
+    unique = set()
+    hashes = []
+    with gzip.open(args.output / "per-frame.jsonl.gz", "xt", compresslevel=3) as raw:
+        for index, snr in enumerate(protocol["ebn0_db"]):
+            panel = {arm: [] for arm in ARMS}
+            for base in seeds:
+                seed = base << 8 | index
+                stream, lines = frame_input(fixture, seed, snr, frames)
+                digest = hashlib.sha256("\n".join(lines).encode()).hexdigest()
+                hashes.append(digest)
+                for line in lines:
+                    observed = line.split(" ", 1)[1]
+                    assert observed not in unique
+                    unique.add(observed)
+                run = subprocess.run([args.binary.resolve()], input=stream, text=True,
+                                     capture_output=True, check=True)
+                samples = {arm: [] for arm in ARMS}
+                for row in csv.DictReader(run.stdout.splitlines()):
+                    arm = row.pop("arm")
+                    result = {field: int(value) for field, value in row.items()}
+                    assert result["valid"] == 1 and result["erasure"] == 0
+                    samples[arm].append(result)
+                assert all(len(value) == frames for value in samples.values())
+                print(json.dumps(dict(snr=snr, seed=seed, observation_sha256=digest, samples=samples)), file=raw)
+                for arm, rows in samples.items():
+                    panel[arm].extend(rows)
+                    all_samples[arm].extend(rows)
+            tables = summarize(panel)
+            panels[str(snr)] = tables
+            print(snr, [(arm, row["frame_error"], row["cpu_ns"])
+                        for arm, row in tables["results"].items()], flush=True)
+    data = dict(A=A, K=K, N=fixture.n, E=E, seeds=seeds, observation_sha256=hashes,
+                unique_observations=len(unique), aggregate=summarize(all_samples), by_snr=panels)
+    (args.output / "result.json").write_text(json.dumps(data, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()

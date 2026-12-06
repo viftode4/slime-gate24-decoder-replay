@@ -1,0 +1,95 @@
+{
+  "targets": {
+    "matched": 26105839.25,
+    "upper": 28893841.499999996
+  },
+  "limits": {
+    "matched": [
+      255000,
+      17665,
+      17762
+    ],
+    "upper": [
+      255000,
+      20490,
+      20512
+    ]
+  },
+  "cpu": {
+    "10000": {
+      "projected": 24748620,
+      "orbgrand": 18170757,
+      "sygrand": 18110474
+    },
+    "15000": {
+      "projected": 25345475,
+      "orbgrand": 23492700,
+      "sygrand": 23299042
+    },
+    "20000": {
+      "projected": 24449418,
+      "orbgrand": 28394888,
+      "sygrand": 28380136
+    },
+    "25000": {
+      "projected": 24859250,
+      "orbgrand": 33482795,
+      "sygrand": 33394646
+    },
+    "30000": {
+      "projected": 24641853,
+      "orbgrand": 38651796,
+      "sygrand": 38682749
+    },
+    "35000": {
+      "projected": 24675845,
+      "orbgrand": 43862045,
+      "sygrand": 43750558
+    },
+    "40000": {
+      "projected": 25569078,
+      "orbgrand": 49025350,
+      "sygrand": 49000930
+    },
+    "50000": {
+      "projected": 24323164,
+      "orbgrand": 59162401,
+      "sygrand": 59104912
+    },
+    "65000": {
+      "projected": 25540970,
+      "orbgrand": 74576515,
+      "sygrand": 74639355
+    },
+    "85000": {
+      "projected": 25233838,
+      "orbgrand": 95222844,
+      "sygrand": 95019454
+    },
+    "110000": {
+      "projected": 28238160,
+      "orbgrand": 121202438,
+      "sygrand": 121331660
+    },
+    "150000": {
+      "projected": 26887201,
+      "orbgrand": 161859051,
+      "sygrand": 161789602
+    },
+    "210000": {
+      "projected": 26363934,
+      "orbgrand": 223413688,
+      "sygrand": 223323265
+    },
+    "300000": {
+      "projected": 27708064,
+      "orbgrand": 315570276,
+      "sygrand": 315579999
+    },
+    "440000": {
+      "projected": 27893175,
+      "orbgrand": 459347288,
+      "sygrand": 459156195
+    }
+  }
+}

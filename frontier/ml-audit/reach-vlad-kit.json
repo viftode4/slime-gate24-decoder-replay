@@ -1,0 +1,31 @@
+{
+  "bch-127-64": {
+    "degree": {
+      "3": 55,
+      "4": 18,
+      "5": 1
+    },
+    "triples": {
+      "residual=0,sum_over_72=False": 22,
+      "residual=0,sum_over_72=True": 5,
+      "residual=1,sum_over_72=False": 18,
+      "residual=2,sum_over_72=False": 7,
+      "residual=3,sum_over_72=False": 3
+    }
+  },
+  "ccsds-128-64": {
+    "degree": {
+      "3": 63,
+      "4": 12
+    },
+    "triples": {
+      "residual=0,sum_over_72=False": 21,
+      "residual=0,sum_over_72=True": 8,
+      "residual=1,sum_over_72=False": 20,
+      "residual=1,sum_over_72=True": 3,
+      "residual=2,sum_over_72=False": 9,
+      "residual=3,sum_over_72=False": 1,
+      "residual=4,sum_over_72=False": 1
+    }
+  }
+}

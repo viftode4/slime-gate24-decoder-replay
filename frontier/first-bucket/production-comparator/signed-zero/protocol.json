@@ -1,0 +1,22 @@
+{
+  "fixture": "3GPP TS 38.212 V16.11.0 UCI A64 CRC11 K75 N128 E144",
+  "aff3ct_commit": "f6aabe7fbbc5e33bcb5ad84b5d268576e8a495f4",
+  "noiseless_seed": 99381,
+  "ebn0_db": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "frames_per_seed": 512,
+  "seeds": [
+    74389545129048539977240947775,
+    20491206352046198448311281469,
+    44680031993288785013164113872,
+    10920980887685556517727622548
+  ],
+  "arms": [
+    "aff3ct4",
+    "aff3ct8"
+  ],
+  "variant": "Ordered SIMD hard decisions, one AFF3CT API callback"
+}

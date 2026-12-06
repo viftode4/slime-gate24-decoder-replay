@@ -1,0 +1,1244 @@
+{
+  "calibration": {
+    "648-snr6.7": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 0.19552,
+        "frame_errors": 15,
+        "bit_errors": 248
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 26290339,
+          "p95_ns": 1394996,
+          "frame_errors": 8,
+          "bit_errors": 134,
+          "truth_reached_on_failed_votes": 7,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 7,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 15207342,
+          "p95_ns": 517750,
+          "frame_errors": 14,
+          "bit_errors": 247,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 6,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 17174134,
+          "p95_ns": 588353,
+          "frame_errors": 13,
+          "bit_errors": 202,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 5,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 19424784,
+          "p95_ns": 685385,
+          "frame_errors": 10,
+          "bit_errors": 197,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 5,
+          "regressed_votes": 0
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 21419437,
+          "p95_ns": 807264,
+          "frame_errors": 10,
+          "bit_errors": 197,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 5,
+          "regressed_votes": 0
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 23547199,
+          "p95_ns": 902051,
+          "frame_errors": 10,
+          "bit_errors": 197,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 5,
+          "regressed_votes": 0
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 27473467,
+          "p95_ns": 1055600,
+          "frame_errors": 9,
+          "bit_errors": 195,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 29639157,
+          "p95_ns": 1093761,
+          "frame_errors": 9,
+          "bit_errors": 195,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 31503544,
+          "p95_ns": 1207253,
+          "frame_errors": 9,
+          "bit_errors": 195,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 33543175,
+          "p95_ns": 1258068,
+          "frame_errors": 9,
+          "bit_errors": 194,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 35625790,
+          "p95_ns": 1393593,
+          "frame_errors": 9,
+          "bit_errors": 185,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 38476169,
+          "p95_ns": 1565405,
+          "frame_errors": 9,
+          "bit_errors": 175,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "calibration-648-snr6.7.in": "6291d2c0b395d12fc5985eb5173b93076f4188cf1cc8a65e0ad7abc22011dfe6",
+        "calibration-648-snr6.7.a": "5a40dfd14cf8200e4342a32d478b2a4668e348b33ff678343aa8754ece9b4678",
+        "calibration-648-snr6.7.votes": "c7bad778e06f010069f75b72ff2ebdb6ad2a9a26f8c19afab58bfbb5b52a6454",
+        "calibration-648-snr6.7.csv": "992364d43edef2b1876e3f4084cecdcfec7d9b06f20586094507afbe4eea7670"
+      }
+    },
+    "1944-snr6.7": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 0.6619860000000002,
+        "frame_errors": 24,
+        "bit_errors": 437
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 84853680,
+          "p95_ns": 4126037,
+          "frame_errors": 14,
+          "bit_errors": 114,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 10,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 49809259,
+          "p95_ns": 1759869,
+          "frame_errors": 22,
+          "bit_errors": 432,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 8,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 58464929,
+          "p95_ns": 2008045,
+          "frame_errors": 20,
+          "bit_errors": 419,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 6,
+          "rescued_votes": 4,
+          "regressed_votes": 0
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 68123514,
+          "p95_ns": 2390852,
+          "frame_errors": 19,
+          "bit_errors": 395,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 5,
+          "rescued_votes": 5,
+          "regressed_votes": 0
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 76217015,
+          "p95_ns": 2735991,
+          "frame_errors": 18,
+          "bit_errors": 342,
+          "truth_reached_on_failed_votes": 7,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 4,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 84266964,
+          "p95_ns": 3015905,
+          "frame_errors": 16,
+          "bit_errors": 338,
+          "truth_reached_on_failed_votes": 9,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 8,
+          "regressed_votes": 0
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 99738070,
+          "p95_ns": 3770940,
+          "frame_errors": 14,
+          "bit_errors": 132,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 3,
+          "rescued_votes": 10,
+          "regressed_votes": 0
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 105185926,
+          "p95_ns": 3865098,
+          "frame_errors": 13,
+          "bit_errors": 131,
+          "truth_reached_on_failed_votes": 12,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 11,
+          "regressed_votes": 0
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 112631942,
+          "p95_ns": 4261731,
+          "frame_errors": 13,
+          "bit_errors": 131,
+          "truth_reached_on_failed_votes": 12,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 11,
+          "regressed_votes": 0
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 115106905,
+          "p95_ns": 4332213,
+          "frame_errors": 13,
+          "bit_errors": 131,
+          "truth_reached_on_failed_votes": 13,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 11,
+          "regressed_votes": 0
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 120800632,
+          "p95_ns": 4609312,
+          "frame_errors": 13,
+          "bit_errors": 131,
+          "truth_reached_on_failed_votes": 12,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 11,
+          "regressed_votes": 0
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 130679589,
+          "p95_ns": 4953458,
+          "frame_errors": 13,
+          "bit_errors": 131,
+          "truth_reached_on_failed_votes": 12,
+          "wins_vs_scalar": 3,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 11,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "calibration-1944-snr6.7.in": "1e25a2f02bcbea704b9357a1d41e7d228eee03ea28cf3d54fca5c4a70590ad46",
+        "calibration-1944-snr6.7.a": "6d18cd04bcb3a8b5f8427da08b67efbd3a20254670da88be9747f299db90210c",
+        "calibration-1944-snr6.7.votes": "b1496a232742e56c10d37142cfe9063edd6c2e0b28e09d4aefcbbab67734b0cb",
+        "calibration-1944-snr6.7.csv": "225b9fb09a42011d0fc598226032c1944debba7e3a47c522f2660fc7427f5ab8"
+      }
+    },
+    "3888-snr6.7": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 1.3434430000000015,
+        "frame_errors": 25,
+        "bit_errors": 89
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 234734737,
+          "p95_ns": 7979904,
+          "frame_errors": 18,
+          "bit_errors": 29,
+          "truth_reached_on_failed_votes": 9,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 7,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 101935413,
+          "p95_ns": 3412689,
+          "frame_errors": 25,
+          "bit_errors": 84,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 7,
+          "rescued_votes": 1,
+          "regressed_votes": 1
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 120898002,
+          "p95_ns": 4093486,
+          "frame_errors": 22,
+          "bit_errors": 44,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 1,
+          "losses_vs_scalar": 5,
+          "rescued_votes": 4,
+          "regressed_votes": 1
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 138891043,
+          "p95_ns": 4762941,
+          "frame_errors": 18,
+          "bit_errors": 30,
+          "truth_reached_on_failed_votes": 10,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 8,
+          "regressed_votes": 1
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 157850543,
+          "p95_ns": 5230758,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 176928252,
+          "p95_ns": 5960988,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 213428208,
+          "p95_ns": 7310471,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 227140180,
+          "p95_ns": 7552353,
+          "frame_errors": 17,
+          "bit_errors": 24,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 246659822,
+          "p95_ns": 8869041,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 265583062,
+          "p95_ns": 8902484,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 280428314,
+          "p95_ns": 9190573,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 315174671,
+          "p95_ns": 10483738,
+          "frame_errors": 17,
+          "bit_errors": 25,
+          "truth_reached_on_failed_votes": 11,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 1,
+          "rescued_votes": 9,
+          "regressed_votes": 1
+        }
+      },
+      "hashes": {
+        "calibration-3888-snr6.7.in": "c991424f81812d6e3f12bf8462a5c9341a782aa016555c02bfc6b4c353efa9a8",
+        "calibration-3888-snr6.7.a": "0442317e8023a8e4250a11b3f9ae664dc287e78ffcc5d71efa0f9e7775d91533",
+        "calibration-3888-snr6.7.votes": "c629b41933c3ccda77dee125c266234d9d36da9ce91201f57d47b9c78273a166",
+        "calibration-3888-snr6.7.csv": "6ae9ec496f8baa5379bc73b31cd80d2e7e306782f80ec1e4bd5606861f5f5f7c"
+      }
+    },
+    "648-snr8.3": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 0.16025500000000292,
+        "frame_errors": 1,
+        "bit_errors": 1
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 24874976,
+          "p95_ns": 911239,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 17072118,
+          "p95_ns": 658835,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 19114651,
+          "p95_ns": 696046,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 20196322,
+          "p95_ns": 780774,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 21743578,
+          "p95_ns": 846245,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 23436621,
+          "p95_ns": 884589,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 26236448,
+          "p95_ns": 977463,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 27656129,
+          "p95_ns": 1090815,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 28983550,
+          "p95_ns": 1067081,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 30059244,
+          "p95_ns": 1150067,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 32080144,
+          "p95_ns": 1270924,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 35177234,
+          "p95_ns": 1249112,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 1,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 1,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "calibration-648-snr8.3.in": "b484438e96c55012f22eb0f693648ddfe5aadc4713d4ee3f4b9210fc6f7be890",
+        "calibration-648-snr8.3.a": "733a28655e101f0c93f85beffc7188b04972b5d147b0e42efbb8db2ba0369f1a",
+        "calibration-648-snr8.3.votes": "6ee0309bd53b100b758a211efd2aae54d74031d771517be7a043a8c26e800df9",
+        "calibration-648-snr8.3.csv": "9bc1881da639be9d6cc3890f9eeff19a08cfaed72ebd72cc6a382a5e62eddb4f"
+      }
+    },
+    "1944-snr8.3": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 0.6620600000000003,
+        "frame_errors": 0,
+        "bit_errors": 0
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 95204090,
+          "p95_ns": 3942944,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 56565339,
+          "p95_ns": 2096141,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 67794124,
+          "p95_ns": 2426390,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 77817458,
+          "p95_ns": 2856205,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 88201779,
+          "p95_ns": 3198387,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 97365732,
+          "p95_ns": 3549696,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 115639460,
+          "p95_ns": 4223069,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 125449973,
+          "p95_ns": 4649668,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 134226162,
+          "p95_ns": 5072124,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 141613136,
+          "p95_ns": 5303375,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 150446606,
+          "p95_ns": 5734422,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 169471802,
+          "p95_ns": 6211869,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 0,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 0,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "calibration-1944-snr8.3.in": "5d3246befbc427f510bde8c2ca4960f997f092f359b0403629e6fe244d884307",
+        "calibration-1944-snr8.3.a": "bec800b0331616c9ea10948758bbdcd9324f5b9a8627845aba05d8120d5aff27",
+        "calibration-1944-snr8.3.votes": "bec800b0331616c9ea10948758bbdcd9324f5b9a8627845aba05d8120d5aff27",
+        "calibration-1944-snr8.3.csv": "12111b8875761d6ea15a87fff7c4fce2112cfd89141152e47e8fadd29b67a45c"
+      }
+    },
+    "3888-snr8.3": {
+      "frames": 32,
+      "vote": {
+        "cpu_s": 1.384952000000002,
+        "frame_errors": 5,
+        "bit_errors": 5
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 312498705,
+          "p95_ns": 10888417,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 8,
+          "cpu_ns": 116253066,
+          "p95_ns": 4304842,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "2": {
+          "rounds": 10,
+          "cpu_ns": 139917442,
+          "p95_ns": 5054306,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "3": {
+          "rounds": 12,
+          "cpu_ns": 163807205,
+          "p95_ns": 5870488,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "4": {
+          "rounds": 14,
+          "cpu_ns": 187613341,
+          "p95_ns": 6682220,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "5": {
+          "rounds": 16,
+          "cpu_ns": 207422784,
+          "p95_ns": 6758623,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "6": {
+          "rounds": 20,
+          "cpu_ns": 252707065,
+          "p95_ns": 8301335,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "7": {
+          "rounds": 22,
+          "cpu_ns": 280017154,
+          "p95_ns": 10064602,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "8": {
+          "rounds": 24,
+          "cpu_ns": 305055775,
+          "p95_ns": 10976852,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "9": {
+          "rounds": 26,
+          "cpu_ns": 327741358,
+          "p95_ns": 11764910,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "10": {
+          "rounds": 28,
+          "cpu_ns": 349318166,
+          "p95_ns": 11694759,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "11": {
+          "rounds": 32,
+          "cpu_ns": 391412340,
+          "p95_ns": 12958658,
+          "frame_errors": 3,
+          "bit_errors": 3,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "calibration-3888-snr8.3.in": "ad7abb4f130ee5c4bf014cb0619506ebb6c0c6ea44e2f5ea7e10c46cdddbd7aa",
+        "calibration-3888-snr8.3.a": "c9852cc2ad550eba7691fd45f88395a39c377aa753bc1ad1267c0fdf8a962620",
+        "calibration-3888-snr8.3.votes": "952f0c827816ac3fcdf6ed5ac9be6db50f4ad26c542179c742fea88de66b8f97",
+        "calibration-3888-snr8.3.csv": "5ca1ec8dbf273b5d4fdd850355850c8097248a553db11f006990302018498b43"
+      }
+    }
+  },
+  "evaluation": {
+    "648-snr6.7": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 0.7785559999999999,
+        "frame_errors": 65,
+        "bit_errors": 912
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 120258058,
+          "p95_ns": 1435581,
+          "frame_errors": 40,
+          "bit_errors": 559,
+          "truth_reached_on_failed_votes": 30,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 25,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 16,
+          "cpu_ns": 115731711,
+          "p95_ns": 930424,
+          "frame_errors": 43,
+          "bit_errors": 650,
+          "truth_reached_on_failed_votes": 27,
+          "wins_vs_scalar": 5,
+          "losses_vs_scalar": 8,
+          "rescued_votes": 22,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-648-snr6.7.in": "f67db230d514f962cbbb32b5059389594599f85673ff0933802eb12875305a1d",
+        "evaluation-648-snr6.7.a": "2ae71798cf971489623c7652c080a04b1523b09740382c1bd3e350bf662d0a7d",
+        "evaluation-648-snr6.7.votes": "a12d75f19c18f80bc19a81af37e4b9d1ce954ee9047d98635e8d68264289968f",
+        "evaluation-648-snr6.7.csv": "15948c4ee0ee63468ee89bd83e9c6039a347e5cc2d80e9ef9d4cbdbab69dbf1d"
+      }
+    },
+    "1944-snr6.7": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 2.967486,
+        "frame_errors": 93,
+        "bit_errors": 1600
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 385816469,
+          "p95_ns": 3801188,
+          "frame_errors": 50,
+          "bit_errors": 454,
+          "truth_reached_on_failed_votes": 45,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 43,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 14,
+          "cpu_ns": 356380421,
+          "p95_ns": 2776376,
+          "frame_errors": 57,
+          "bit_errors": 883,
+          "truth_reached_on_failed_votes": 38,
+          "wins_vs_scalar": 4,
+          "losses_vs_scalar": 11,
+          "rescued_votes": 36,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-1944-snr6.7.in": "dfe60b320c0ed985d11103ea3f8fb460cd73a1ce243906a55d803143fb91f063",
+        "evaluation-1944-snr6.7.a": "fc92b6485061179509018633ac9c6c1ceacc655384ec0c6d747d4d99e1931574",
+        "evaluation-1944-snr6.7.votes": "9217d5d0b872e69d20b7d37916c5eca242f3806ef179b151dc14314f93a179be",
+        "evaluation-1944-snr6.7.csv": "182e52d3b79ba52eea4919a1328e89f2b8d694ac36757bc8d607a11abef80f06"
+      }
+    },
+    "3888-snr6.7": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 6.2353439999999996,
+        "frame_errors": 129,
+        "bit_errors": 1534
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 1090137405,
+          "p95_ns": 8455254,
+          "frame_errors": 90,
+          "bit_errors": 164,
+          "truth_reached_on_failed_votes": 42,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 39,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 22,
+          "cpu_ns": 1064455424,
+          "p95_ns": 8316103,
+          "frame_errors": 74,
+          "bit_errors": 345,
+          "truth_reached_on_failed_votes": 59,
+          "wins_vs_scalar": 18,
+          "losses_vs_scalar": 2,
+          "rescued_votes": 55,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-3888-snr6.7.in": "a1e377f2ab5d6552318137dee6420b26ab51d0cd35a58fb537684b56e9ed71b3",
+        "evaluation-3888-snr6.7.a": "85131f8ab0df9e79050d6c578e92ddb3d06bc18c9ae15d1f60e699ebb53fc8b4",
+        "evaluation-3888-snr6.7.votes": "a85752e5dc927f0cfaa7b86b94f5c8bda45a96ba58e6395f25f19b334c9d4d55",
+        "evaluation-3888-snr6.7.csv": "2eb785fc4468f157c3ada3836f95f103d5df5db377358675d9962fe16345e5f9"
+      }
+    },
+    "648-snr8.3": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 0.7277819999999977,
+        "frame_errors": 2,
+        "bit_errors": 2
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 125770372,
+          "p95_ns": 1163773,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 16,
+          "cpu_ns": 125106068,
+          "p95_ns": 1066049,
+          "frame_errors": 0,
+          "bit_errors": 0,
+          "truth_reached_on_failed_votes": 2,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-648-snr8.3.in": "43e95b8c382d3451c8ad9a6f0235df970490e18973463d3123c84b01266e3211",
+        "evaluation-648-snr8.3.a": "be49b82e793539876db9a209544115992fbda64fc9d2df715acadb81ee17e144",
+        "evaluation-648-snr8.3.votes": "7656c3cb1604c040434e0143447c5da1ce52268d5c8c44462c410c339a06648e",
+        "evaluation-648-snr8.3.csv": "a146364ee9d3896bd638a61c711e12902eec6209acf5b150b2099ebab0b03719"
+      }
+    },
+    "1944-snr8.3": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 2.9919469999999997,
+        "frame_errors": 8,
+        "bit_errors": 8
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 424004115,
+          "p95_ns": 3626410,
+          "frame_errors": 6,
+          "bit_errors": 6,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 14,
+          "cpu_ns": 395301278,
+          "p95_ns": 3035732,
+          "frame_errors": 6,
+          "bit_errors": 6,
+          "truth_reached_on_failed_votes": 5,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 2,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-1944-snr8.3.in": "ddaa0eae0aca7bdb774908feb11f21627ba52f3be7bb80b1dd7d6a1dc7404dfb",
+        "evaluation-1944-snr8.3.a": "f4da5ef69f6ec0c00feb7ff6da1fb0877436c402abcc4f94242c5150d5e2a6c2",
+        "evaluation-1944-snr8.3.votes": "7f66e8efde3e9eb78d2185cae67a8677f8f2998c16d284317b39f84ee0355e53",
+        "evaluation-1944-snr8.3.csv": "c99259b0d72ba618e663a3e732e084b7ab0ba1166c0bdea653c2c84081e2f1e0"
+      }
+    },
+    "3888-snr8.3": {
+      "frames": 144,
+      "vote": {
+        "cpu_s": 6.248386,
+        "frame_errors": 14,
+        "bit_errors": 15
+      },
+      "arms": {
+        "0": {
+          "rounds": 50,
+          "cpu_ns": 1409549470,
+          "p95_ns": 10616387,
+          "frame_errors": 8,
+          "bit_errors": 10,
+          "truth_reached_on_failed_votes": 6,
+          "wins_vs_scalar": 0,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 6,
+          "regressed_votes": 0
+        },
+        "1": {
+          "rounds": 22,
+          "cpu_ns": 1267942075,
+          "p95_ns": 9758988,
+          "frame_errors": 6,
+          "bit_errors": 8,
+          "truth_reached_on_failed_votes": 8,
+          "wins_vs_scalar": 2,
+          "losses_vs_scalar": 0,
+          "rescued_votes": 8,
+          "regressed_votes": 0
+        }
+      },
+      "hashes": {
+        "evaluation-3888-snr8.3.in": "cde243047f271d2fb3c1a537e655c8e157a68cb3a9ba951a232a6842b59b4f83",
+        "evaluation-3888-snr8.3.a": "12f9c3ebbb23c9963698a860a809c2fbffb6a599f3afe368e40053d873d072df",
+        "evaluation-3888-snr8.3.votes": "362aea38eeccc99d245b705b478ffbdbfb769649e821e1a72d877d913e58cfee",
+        "evaluation-3888-snr8.3.csv": "94f35051ca81936395a387d1beaf25ab3b898c6e2f538d02907ec9736e46acf5"
+      }
+    }
+  },
+  "protocol": {
+    "648-snr6.7": {
+      "calibration_seed": 42742318,
+      "evaluation_seed": 77406318,
+      "selected_joint_rounds": 16,
+      "degree": 7
+    },
+    "1944-snr6.7": {
+      "calibration_seed": 42743614,
+      "evaluation_seed": 77407614,
+      "selected_joint_rounds": 14,
+      "degree": 7
+    },
+    "3888-snr6.7": {
+      "calibration_seed": 42745558,
+      "evaluation_seed": 77409558,
+      "selected_joint_rounds": 22,
+      "degree": 7
+    },
+    "648-snr8.3": {
+      "calibration_seed": 42742478,
+      "evaluation_seed": 77406478,
+      "selected_joint_rounds": 16,
+      "degree": 8
+    },
+    "1944-snr8.3": {
+      "calibration_seed": 42743774,
+      "evaluation_seed": 77407774,
+      "selected_joint_rounds": 14,
+      "degree": 8
+    },
+    "3888-snr8.3": {
+      "calibration_seed": 42745718,
+      "evaluation_seed": 77409718,
+      "selected_joint_rounds": 22,
+      "degree": 8
+    }
+  }
+}

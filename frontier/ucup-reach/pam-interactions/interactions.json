@@ -1,0 +1,431 @@
+{
+  "samples/01.in": {
+    "common": {
+      "frames": 100,
+      "errors": 1204,
+      "frame_errors": 40,
+      "prep_cpu_ns": 233437330,
+      "truth_preferred": 38,
+      "truth_within_degree3": 6,
+      "truth_in_pool_degree3": 6,
+      "bounded_candidates_scored": 13666,
+      "bounded_candidates_pruned": 55934,
+      "scored_triples_without_overlap": 57,
+      "cache_cpu_ns": 89077717
+    },
+    "error_degrees_4_includes_larger": {
+      "4": 34,
+      "1": 6
+    },
+    "trace_cpu_seconds": 0.5565889999999999,
+    "shortlist": {
+      "rank": {
+        "errors": 1237,
+        "frame_errors": 37,
+        "better": 11,
+        "worse": 25,
+        "found": 6,
+        "changed": 37,
+        "scoring_cpu_ns": 99801265
+      },
+      "pair64": {
+        "errors": 1239,
+        "frame_errors": 37,
+        "better": 10,
+        "worse": 26,
+        "found": 6,
+        "changed": 37,
+        "scoring_cpu_ns": 198369851,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 1239,
+        "frame_errors": 37,
+        "better": 10,
+        "worse": 26,
+        "found": 6,
+        "changed": 37,
+        "scoring_cpu_ns": 161068312,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "exhaustive": {
+        "errors": 1239,
+        "frame_errors": 37,
+        "better": 10,
+        "worse": 26,
+        "found": 6,
+        "changed": 37,
+        "scoring_cpu_ns": 908629080,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      }
+    }
+  },
+  "samples/10.in": {
+    "common": {
+      "frames": 100,
+      "errors": 489,
+      "frame_errors": 94,
+      "prep_cpu_ns": 2185932099,
+      "truth_preferred": 63,
+      "truth_within_degree3": 41,
+      "truth_in_pool_degree3": 32,
+      "bounded_candidates_scored": 13654,
+      "bounded_candidates_pruned": 55946,
+      "scored_triples_without_overlap": 45,
+      "cache_cpu_ns": 336162711
+    },
+    "error_degrees_4_includes_larger": {
+      "3": 15,
+      "1": 13,
+      "4": 53,
+      "2": 13
+    },
+    "trace_cpu_seconds": 4.170399,
+    "shortlist": {
+      "rank": {
+        "errors": 425,
+        "frame_errors": 91,
+        "better": 51,
+        "worse": 15,
+        "found": 27,
+        "changed": 74,
+        "scoring_cpu_ns": 145756019
+      },
+      "pair64": {
+        "errors": 420,
+        "frame_errors": 90,
+        "better": 52,
+        "worse": 15,
+        "found": 29,
+        "changed": 74,
+        "scoring_cpu_ns": 505633170,
+        "only_correct": 1,
+        "only_rank_correct": 0,
+        "only_found": 2,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 420,
+        "frame_errors": 90,
+        "better": 52,
+        "worse": 15,
+        "found": 26,
+        "changed": 74,
+        "scoring_cpu_ns": 414918836,
+        "only_correct": 1,
+        "only_rank_correct": 0,
+        "only_found": 3,
+        "only_rank_found": 4
+      },
+      "exhaustive": {
+        "errors": 420,
+        "frame_errors": 90,
+        "better": 52,
+        "worse": 15,
+        "found": 32,
+        "changed": 74,
+        "scoring_cpu_ns": 1423295870,
+        "only_correct": 1,
+        "only_rank_correct": 0,
+        "only_found": 5,
+        "only_rank_found": 0
+      }
+    }
+  },
+  "samples/19.in": {
+    "common": {
+      "frames": 100,
+      "errors": 2778,
+      "frame_errors": 98,
+      "prep_cpu_ns": 803388846,
+      "truth_preferred": 91,
+      "truth_within_degree3": 6,
+      "truth_in_pool_degree3": 4,
+      "bounded_candidates_scored": 13693,
+      "bounded_candidates_pruned": 55907,
+      "scored_triples_without_overlap": 91,
+      "cache_cpu_ns": 183810402
+    },
+    "error_degrees_4_includes_larger": {
+      "4": 92,
+      "3": 4,
+      "2": 2
+    },
+    "trace_cpu_seconds": 2.1559540000000004,
+    "shortlist": {
+      "rank": {
+        "errors": 2783,
+        "frame_errors": 96,
+        "better": 38,
+        "worse": 46,
+        "found": 3,
+        "changed": 89,
+        "scoring_cpu_ns": 114409099
+      },
+      "pair64": {
+        "errors": 2777,
+        "frame_errors": 96,
+        "better": 41,
+        "worse": 45,
+        "found": 4,
+        "changed": 90,
+        "scoring_cpu_ns": 321067724,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 1,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 2777,
+        "frame_errors": 96,
+        "better": 41,
+        "worse": 45,
+        "found": 2,
+        "changed": 90,
+        "scoring_cpu_ns": 258843683,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 1
+      },
+      "exhaustive": {
+        "errors": 2777,
+        "frame_errors": 96,
+        "better": 41,
+        "worse": 45,
+        "found": 4,
+        "changed": 90,
+        "scoring_cpu_ns": 1015803261,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 1,
+        "only_rank_found": 0
+      }
+    }
+  },
+  "samples/34.in": {
+    "common": {
+      "frames": 100,
+      "errors": 891,
+      "frame_errors": 42,
+      "prep_cpu_ns": 2742269019,
+      "truth_preferred": 34,
+      "truth_within_degree3": 24,
+      "truth_in_pool_degree3": 22,
+      "bounded_candidates_scored": 13621,
+      "bounded_candidates_pruned": 55979,
+      "scored_triples_without_overlap": 21,
+      "cache_cpu_ns": 303291685
+    },
+    "error_degrees_4_includes_larger": {
+      "2": 7,
+      "1": 16,
+      "4": 18,
+      "3": 1
+    },
+    "trace_cpu_seconds": 4.5826530000000005,
+    "shortlist": {
+      "rank": {
+        "errors": 854,
+        "frame_errors": 33,
+        "better": 26,
+        "worse": 5,
+        "found": 22,
+        "changed": 32,
+        "scoring_cpu_ns": 181639598
+      },
+      "pair64": {
+        "errors": 858,
+        "frame_errors": 33,
+        "better": 25,
+        "worse": 6,
+        "found": 22,
+        "changed": 32,
+        "scoring_cpu_ns": 478718670,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 858,
+        "frame_errors": 33,
+        "better": 25,
+        "worse": 6,
+        "found": 22,
+        "changed": 32,
+        "scoring_cpu_ns": 378272297,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "exhaustive": {
+        "errors": 858,
+        "frame_errors": 33,
+        "better": 25,
+        "worse": 6,
+        "found": 22,
+        "changed": 32,
+        "scoring_cpu_ns": 1858638957,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      }
+    }
+  },
+  "holdout-large/seed7301.in": {
+    "common": {
+      "frames": 60,
+      "errors": 1389,
+      "frame_errors": 59,
+      "prep_cpu_ns": 1436476595,
+      "truth_preferred": 57,
+      "truth_within_degree3": 5,
+      "truth_in_pool_degree3": 4,
+      "bounded_candidates_scored": 8213,
+      "bounded_candidates_pruned": 33547,
+      "scored_triples_without_overlap": 51,
+      "cache_cpu_ns": 186112526
+    },
+    "error_degrees_4_includes_larger": {
+      "1": 1,
+      "4": 54,
+      "3": 2,
+      "2": 2
+    },
+    "trace_cpu_seconds": 2.5606820000000003,
+    "shortlist": {
+      "rank": {
+        "errors": 1355,
+        "frame_errors": 59,
+        "better": 37,
+        "worse": 20,
+        "found": 4,
+        "changed": 59,
+        "scoring_cpu_ns": 91953796
+      },
+      "pair64": {
+        "errors": 1353,
+        "frame_errors": 59,
+        "better": 37,
+        "worse": 20,
+        "found": 4,
+        "changed": 59,
+        "scoring_cpu_ns": 303395387,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 1353,
+        "frame_errors": 59,
+        "better": 37,
+        "worse": 20,
+        "found": 2,
+        "changed": 59,
+        "scoring_cpu_ns": 234306444,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 2
+      },
+      "exhaustive": {
+        "errors": 1353,
+        "frame_errors": 59,
+        "better": 37,
+        "worse": 20,
+        "found": 4,
+        "changed": 59,
+        "scoring_cpu_ns": 896796415,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      }
+    }
+  },
+  "holdout-large/seed7303.in": {
+    "common": {
+      "frames": 60,
+      "errors": 312,
+      "frame_errors": 25,
+      "prep_cpu_ns": 1533332646,
+      "truth_preferred": 16,
+      "truth_within_degree3": 21,
+      "truth_in_pool_degree3": 20,
+      "bounded_candidates_scored": 8165,
+      "bounded_candidates_pruned": 33595,
+      "scored_triples_without_overlap": 5,
+      "cache_cpu_ns": 210137627
+    },
+    "error_degrees_4_includes_larger": {
+      "3": 1,
+      "1": 17,
+      "4": 4,
+      "2": 3
+    },
+    "trace_cpu_seconds": 2.677986000000001,
+    "shortlist": {
+      "rank": {
+        "errors": 298,
+        "frame_errors": 16,
+        "better": 13,
+        "worse": 2,
+        "found": 20,
+        "changed": 16,
+        "scoring_cpu_ns": 98740804
+      },
+      "pair64": {
+        "errors": 298,
+        "frame_errors": 16,
+        "better": 13,
+        "worse": 2,
+        "found": 20,
+        "changed": 16,
+        "scoring_cpu_ns": 314036392,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "bounded": {
+        "errors": 298,
+        "frame_errors": 16,
+        "better": 13,
+        "worse": 2,
+        "found": 20,
+        "changed": 16,
+        "scoring_cpu_ns": 253697928,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      },
+      "exhaustive": {
+        "errors": 298,
+        "frame_errors": 16,
+        "better": 13,
+        "worse": 2,
+        "found": 20,
+        "changed": 16,
+        "scoring_cpu_ns": 1026433305,
+        "only_correct": 0,
+        "only_rank_correct": 0,
+        "only_found": 0,
+        "only_rank_found": 0
+      }
+    }
+  }
+}

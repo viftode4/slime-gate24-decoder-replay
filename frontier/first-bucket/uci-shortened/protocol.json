@@ -1,0 +1,18 @@
+{
+  "specification": "ETSI TS 138 212 V16.11.0",
+  "A": 64,
+  "K": 75,
+  "N": 128,
+  "E": 112,
+  "n_max": 10,
+  "n_pc": 0,
+  "i_il": 0,
+  "i_bil": 1,
+  "i_seg": 0,
+  "crc_polynomial": "0xe21",
+  "channel": "BPSK IID AWGN on transmitted coordinates, payload Eb/N0",
+  "quantization_scale": 256,
+  "transmitted_integer_clip": 4095,
+  "shortened_integer_llr": 524288,
+  "srsran_4g_commit": "9d2aac7dcbc65f3bce8b9f1dd77a6fe631fd477a"
+}

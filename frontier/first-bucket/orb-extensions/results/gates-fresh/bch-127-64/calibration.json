@@ -1,0 +1,221 @@
+{
+  "observation_sha256": [
+    "46eaff587b1e7dd9af8b582cea1e5ec1ac2ea739a97f758f85583d19bc66db93",
+    "97cc8ddf6982a5bb50aa78e3ac244093f7499537e419761b077ee728b8c89ce7",
+    "efd93e43f11764debd755b54b53fd8de9ff6712c374174b0c19bcbb0a23a48b4",
+    "cb90cdeffe0c7f1005c107ec64c3ffe6cd121a4c50a4538d072d5e62b1e454ad"
+  ],
+  "calibration_cpu_ns": {
+    "10000": {
+      "projected": 48099906,
+      "zero": 50375093,
+      "extended_zero": 48453673,
+      "orbgrand": 21417018,
+      "partial": 21361293,
+      "segmented": 21065660,
+      "segmented8": 21211903,
+      "segment_local8": 23997521,
+      "gate16": 18813889,
+      "gate24": 17781837
+    },
+    "14000": {
+      "projected": 48001563,
+      "zero": 50473221,
+      "extended_zero": 48345883,
+      "orbgrand": 25466884,
+      "partial": 25402848,
+      "segmented": 25009300,
+      "segmented8": 24963919,
+      "segment_local8": 25334406,
+      "gate16": 18794196,
+      "gate24": 17869672
+    },
+    "18000": {
+      "projected": 47562402,
+      "zero": 49917355,
+      "extended_zero": 47752435,
+      "orbgrand": 29621522,
+      "partial": 29456643,
+      "segmented": 29226389,
+      "segmented8": 29181059,
+      "segment_local8": 29694112,
+      "gate16": 20429774,
+      "gate24": 20273439
+    },
+    "22000": {
+      "projected": 47395840,
+      "zero": 49637551,
+      "extended_zero": 47549852,
+      "orbgrand": 33733074,
+      "partial": 33540063,
+      "segmented": 33299560,
+      "segmented8": 33313480,
+      "segment_local8": 33335478,
+      "gate16": 23048576,
+      "gate24": 22894711
+    },
+    "26000": {
+      "projected": 47429463,
+      "zero": 49724035,
+      "extended_zero": 47610198,
+      "orbgrand": 38018629,
+      "partial": 37755959,
+      "segmented": 37536370,
+      "segmented8": 37427222,
+      "segment_local8": 37765455,
+      "gate16": 26297428,
+      "gate24": 26100857
+    },
+    "30000": {
+      "projected": 48347073,
+      "zero": 50871635,
+      "extended_zero": 48489127,
+      "orbgrand": 42439804,
+      "partial": 42097808,
+      "segmented": 41917750,
+      "segmented8": 41902547,
+      "segment_local8": 42132314,
+      "gate16": 29535451,
+      "gate24": 29339461
+    },
+    "35000": {
+      "projected": 48815897,
+      "zero": 51378565,
+      "extended_zero": 49158333,
+      "orbgrand": 47755470,
+      "partial": 47318715,
+      "segmented": 47256331,
+      "segmented8": 47044794,
+      "segment_local8": 47289364,
+      "gate16": 33605546,
+      "gate24": 33299309
+    },
+    "41000": {
+      "projected": 48198787,
+      "zero": 50490556,
+      "extended_zero": 48236725,
+      "orbgrand": 53971856,
+      "partial": 53337559,
+      "segmented": 53166643,
+      "segmented8": 53171911,
+      "segment_local8": 53232377,
+      "gate16": 38069946,
+      "gate24": 37806940
+    },
+    "48000": {
+      "projected": 49275005,
+      "zero": 51374859,
+      "extended_zero": 49263537,
+      "orbgrand": 61297187,
+      "partial": 60611030,
+      "segmented": 60596012,
+      "segmented8": 60475577,
+      "segment_local8": 60629661,
+      "gate16": 43537653,
+      "gate24": 43334446
+    },
+    "60000": {
+      "projected": 49867983,
+      "zero": 51808317,
+      "extended_zero": 49653702,
+      "orbgrand": 73873983,
+      "partial": 72693376,
+      "segmented": 72936571,
+      "segmented8": 72966540,
+      "segment_local8": 73082246,
+      "gate16": 52703494,
+      "gate24": 50022735
+    },
+    "75000": {
+      "projected": 50101120,
+      "zero": 51897213,
+      "extended_zero": 49534678,
+      "orbgrand": 89203288,
+      "partial": 86956590,
+      "segmented": 88227765,
+      "segmented8": 88169266,
+      "segment_local8": 88313085,
+      "gate16": 60555001,
+      "gate24": 52563820
+    },
+    "100000": {
+      "projected": 50657291,
+      "zero": 52499804,
+      "extended_zero": 50080385,
+      "orbgrand": 115169826,
+      "partial": 105403584,
+      "segmented": 114179395,
+      "segmented8": 114010149,
+      "segment_local8": 114134122,
+      "gate16": 70952527,
+      "gate24": 56221987
+    },
+    "150000": {
+      "projected": 49870626,
+      "zero": 51680055,
+      "extended_zero": 49278619,
+      "orbgrand": 166175253,
+      "partial": 156354426,
+      "segmented": 165108987,
+      "segmented8": 165219830,
+      "segment_local8": 165330185,
+      "gate16": 71068394,
+      "gate24": 55548919
+    },
+    "250000": {
+      "projected": 49452070,
+      "zero": 50968044,
+      "extended_zero": 48687206,
+      "orbgrand": 268752070,
+      "partial": 258647068,
+      "segmented": 267489673,
+      "segmented8": 267511198,
+      "segment_local8": 267589805,
+      "gate16": 71077430,
+      "gate24": 55240689
+    },
+    "440000": {
+      "projected": 49477277,
+      "zero": 51128053,
+      "extended_zero": 48699582,
+      "orbgrand": 463686173,
+      "partial": 453184904,
+      "segmented": 462360588,
+      "segmented8": 462421866,
+      "segment_local8": 462129727,
+      "gate16": 72118634,
+      "gate24": 55658037
+    }
+  },
+  "reference_arm": "projected",
+  "target_cpu_ns": 48815897,
+  "panels": {
+    "matched": {
+      "orbgrand": 36024,
+      "partial": 36492,
+      "segmented": 36583,
+      "segmented8": 36734,
+      "segment_local8": 36541,
+      "gate16": 54910,
+      "gate24": 57835
+    },
+    "upper": {
+      "orbgrand": 43070,
+      "partial": 43695,
+      "segmented": 43800,
+      "segmented8": 43843,
+      "segment_local8": 43750,
+      "gate16": 66562,
+      "gate24": 99428
+    },
+    "full": {
+      "orbgrand": 440000,
+      "partial": 440000,
+      "segmented": 440000,
+      "segmented8": 440000,
+      "segment_local8": 440000,
+      "gate16": 440000,
+      "gate24": 440000
+    }
+  }
+}

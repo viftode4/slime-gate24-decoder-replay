@@ -1,0 +1,15 @@
+bch-127-64 matched gate24 vs projected recoveries 2 losses 128 p=1.25e-35
+bch-127-64 matched gate24 vs zero recoveries 4 losses 215 p=2.25e-58
+bch-127-64 upper gate24 vs projected recoveries 210 losses 16 p=2.58e-44
+bch-127-64 upper gate24 vs zero recoveries 121 losses 12 p=7.81e-24
+bch-127-64 full gate24 vs projected recoveries 215 losses 16 p=1.16e-45
+bch-127-64 full gate24 vs zero recoveries 128 losses 12 p=1.15e-25
+ccsds-128-64 matched gate24 vs projected recoveries 0 losses 112 p=3.85e-34
+ccsds-128-64 matched gate24 vs zero recoveries 1 losses 152 p=2.7e-44
+ccsds-128-64 upper gate24 vs projected recoveries 238 losses 13 p=1.07e-54
+ccsds-128-64 upper gate24 vs zero recoveries 198 losses 9 p=1.64e-47
+ccsds-128-64 full gate24 vs projected recoveries 239 losses 14 p=5.14e-54
+ccsds-128-64 full gate24 vs zero recoveries 201 losses 8 p=2e-49
+repetition matched gate24 vs projected recoveries 206 losses 13 p=7.54e-46
+repetition upper gate24 vs projected recoveries 218 losses 11 p=4.35e-51
+repetition full gate24 vs projected recoveries 219 losses 16 p=9.58e-47
